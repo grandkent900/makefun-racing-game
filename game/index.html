@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Amber Ridge Rush — Top-Down 2D Racing</title>
+<style>
+  html, body { margin: 0; padding: 0; background: #10151c; height: 100%; }
+  body { display: flex; align-items: center; justify-content: center; min-height: 100vh; font-family: sans-serif; }
+  #wrap { text-align: center; }
+  canvas { display: block; width: min(1280px, 96vw); height: auto; border-radius: 10px; box-shadow: 0 8px 40px rgba(0,0,0,0.6); background: #2f7d32; cursor: pointer; }
+  #hint { color: #94a3b8; font-size: 14px; margin-top: 10px; }
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="760"></canvas>
+  <div id="hint">Amber Ridge Rush — Arrow keys / WASD to drive, P to pause, Enter to start. 3 laps, 4 racers.</div>
+</div>
+<script type="module" src="./game.js"></script>
+</body>
+</html>
